@@ -1,7 +1,8 @@
 Snakemake workflows will be available under the `snake/` directory.
 
 ## Types of input
-### clr
+### clr -- Continuous Long Reads from PacBio machines
+These low-quality reads are generally much longer than "HiFi" reads.
 
 * clr.snakemake
   * intended for microbial genomes, along with their plasmids
@@ -13,7 +14,8 @@ Snakemake workflows will be available under the `snake/` directory.
   * uses **raptor** and **racon**
   * copied from PB internal "ipa/workflow/clr/snake/clr.ipa.snakemake"
 
-### ccs
+### ccs -- Circular Consensus Sequence reads from PacBio Sequel-II machines
+These "HiFi" reads are the results of `ccs` processing the low-quality reads from each ZMW (zero-mode waveguide) of a Sequal-II run.
 
 * ccs.ipa.snakemake
   * intended for larger genomes
