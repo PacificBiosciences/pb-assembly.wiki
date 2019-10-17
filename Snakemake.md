@@ -13,6 +13,8 @@ These low-quality reads are generally much longer than "HiFi" reads.
   * mainly a sub-workflow of clr.snakemake (but we run it twice, so standard Snakemake "subworkflow" would not work)
   * uses **raptor**, **racon**, etc.
   * copied from PB internal "ipa/workflow/clr/snake/clr.ipa.snakemake"
+* [clr.falcon.snakemake](../../blob/snake/snake/clr/falcon/clr.falcon.snakemake)
+  * This is based on pypeflow `fc_run.py` and Cromwell HGAP4 assembly workflows.
 
 ### CCS -- Circular Consensus Sequence reads from PacBio Sequel-II machines
 These "HiFi" reads are the results of `ccs` processing the low-quality reads from each ZMW (zero-mode waveguide) of a Sequal-II run.
@@ -21,6 +23,8 @@ These "HiFi" reads are the results of `ccs` processing the low-quality reads fro
   * intended for larger genomes
   * uses **raptor**, **racon**, etc.
   * copied from PB internal "ipa/workflow/ccs/snake/ccs.ipa.snakemake"
+* [ccs.falcon.snakemake](../../blob/snake/snake/ccs/falcon/ccs.falcon.snakemake)
+  * This is only the "preads" part of the FALCON (clr) workflow.
 
 ### Other
 
@@ -31,4 +35,10 @@ These "HiFi" reads are the results of `ccs` processing the low-quality reads fro
 
 ## Configuration
 
-(Details on configuration to follow ...)
+* ncpus, threads, memory, etc.
+
+You can always copy and modify a Snakefile. In particular, you [can modify the `threads` and `resources` properties](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html). We think this is much simpler than specifying per-task limits via configfile.
+
+* Other configuration
+
+We still support some configuration similar to FALCON, but we will probably delete all that. As mentioned above, it's much simpler to copy and modify your Snakefile.
