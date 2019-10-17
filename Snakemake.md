@@ -39,6 +39,8 @@ These "HiFi" reads are the results of `ccs` processing the low-quality reads fro
 
 You can always copy and modify a Snakefile. In particular, you [can modify the `threads` and `resources` properties](https://snakemake.readthedocs.io/en/stable/snakefiles/rules.html). We think this is much simpler than specifying per-task limits via configfile.
 
+Also (as Sarah pointed out at the meeting), you can configure almost as much in snakemake as in pypeflow by using ["cluster configuration"](https://snakemake.readthedocs.io/en/stable/snakefiles/configuration.html#cluster-configuration).
+
 * Other configuration
 
 We still support some configuration similar to FALCON, but we will probably delete all that. As mentioned above, it's much simpler to copy and modify your Snakefile.
