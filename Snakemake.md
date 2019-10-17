@@ -1,4 +1,4 @@
-Snakemake workflows will be available under the `snake/` directory.
+Snakemake workflows will be available under the [`snake/`](../blob/master/snake/) directory (currently only on the [`snake` branch](../blob/snake/snake/)).
 
 ## Types of input
 ### CLR -- Continuous Long Reads from PacBio machines
