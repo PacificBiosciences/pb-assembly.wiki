@@ -28,7 +28,7 @@ These "HiFi" reads are the results of `ccs` processing the low-quality reads fro
 
 ### Other
 
-* [Racon Snakemake](../blob/snake/snake/ccs/racon/Snakemake)
+* [Racon Snakemake](../blob/snake/snake/ccs/racon/ccs.racon.snakemake)
   * intended for polishing an indexed fasta
   * uses **racon** and **pbmm2** (our fork of **minimap2**)
   * copied from PB internal http://bitbucket.pacificbiosciences.com:7990/users/zkronenberg/repos/racon_snake/
