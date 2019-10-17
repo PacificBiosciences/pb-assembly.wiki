@@ -4,7 +4,7 @@ Snakemake workflows will be available under the `snake/` directory.
 ### CLR -- Continuous Long Reads from PacBio machines
 These low-quality reads are generally much longer than "HiFi" reads.
 
-* [clr.snakemake](../blob/snake/snake/clr/clr.snakemake)
+* [clr.snakemake](blob/snake/snake/clr/clr.snakemake)
   * intended for microbial genomes, along with their plasmids
   * uses "clr.ipa.snakemake" in 2 different sub-directories, first for the main chromosome,
     then for the plasmids
