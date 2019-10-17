@@ -1,7 +1,5 @@
 Snakemake workflows will be available under the `snake/` directory.
 
-[foo](../blob/master/README.md)
-
 ## Types of input
 ### CLR -- Continuous Long Reads from PacBio machines
 These low-quality reads are generally much longer than "HiFi" reads.
