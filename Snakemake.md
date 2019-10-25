@@ -23,7 +23,7 @@ These "HiFi" reads are the results of `ccs` processing the low-quality reads fro
   * intended for larger genomes
   * uses **raptor**, **racon**, etc.
   * copied from PB internal "ipa/workflow/ccs/snake/ccs.ipa.snakemake"
-* [ccs.falcon.snakemake](../blob/snake/snake/ccs/falcon/ccs.falcon.snakemake)
+* [ccs.falcon.snakemake](../blob/snake/snake/ccs/falcon/falcon.ccs.snakemake)
   * This is only the "preads" part of the FALCON (clr) workflow.
 
 ### Other
