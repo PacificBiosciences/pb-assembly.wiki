@@ -149,3 +149,10 @@ Then, follow the steps for pb-falcon, but download the tarball from the "Manual 
 
 * http://bamboo.pacificbiosciences.com:8085/browse/SAT-BIOB/latest
 * http://bamboo.pacificbiosciences.com:8085/browse/SAT-BIOB-195/artifact/shared/falconc_tarball/falconc.tar.gz e.g.
+
+
+## Bioconda "autobump" bot
+
+Next time we release, we will see if the "autobump" bot finds it. I think me might have to use bioconda-utils to notify the bot, which is a pain. But either way, we will eventually have to Approve and Merge the bot's changes, e.g. see comments from "BiocondaBot" at
+
+* https://github.com/bioconda/bioconda-recipes/pull/18575
