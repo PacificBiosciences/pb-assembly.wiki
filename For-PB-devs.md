@@ -153,6 +153,8 @@ Then, follow the steps for pb-falcon, but download the tarball from the "Manual 
 
 ## Bioconda "autobump" bot
 
-Next time we release, we will see if the "autobump" bot finds it. I think me might have to use bioconda-utils to notify the bot, which is a pain. But either way, we will eventually have to Approve and Merge the bot's changes, e.g. see comments from "BiocondaBot" at
+After you tag your release, BiocondaBot auto detects it, sometimes in an hour, sometimes a day. Alternatively, you can join bioconda on gitter and tell the bot to scan your repo. And there is a way to start the bot directly via **bioconda-utils**.
+
+You will have to merge/approve the PR that it generates, e.g. see comments from "BiocondaBot" at
 
 * https://github.com/bioconda/bioconda-recipes/pull/18575
