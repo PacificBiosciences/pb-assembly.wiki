@@ -155,6 +155,11 @@ Then, follow the steps for pb-falcon, but download the tarball from the "Manual 
 
 After you tag your release, BiocondaBot auto detects it, sometimes in an hour, sometimes a day. Alternatively, you can join bioconda on gitter and tell the bot to scan your repo. And there is a way to start the bot directly via **bioconda-utils**.
 
-You will have to merge/approve the PR that it generates, e.g. see comments from "BiocondaBot" at
+After the PR exists, someone will have to Or, you can simply "Review" and "Approve".
 
-* https://github.com/bioconda/bioconda-recipes/pull/18575
+Then, you have 2 choices:
+
+1. merge/approve the PR that it generates, e.g. see comments from "BiocondaBot" at
+    * https://github.com/bioconda/bioconda-recipes/pull/18575
+2. Add the following comment: `@bioconda-bot please merge`, e.g.
+    * https://github.com/bioconda/bioconda-recipes/pull/19223
